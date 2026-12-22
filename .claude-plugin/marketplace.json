@@ -1,0 +1,12 @@
+{
+  "name": "argentic",
+  "owner": { "name": "Argentic", "email": "support@argentictech.com" },
+  "description": "Plugins published by Argentic",
+  "plugins": [
+    {
+      "name": "cash-application-101",
+      "source": "./",
+      "description": "Work out who paid you, read remittances and bank files, match payments to open invoices, and prepare a file for your accounting system."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+All companies, people and payments in this file are fictional.
+
+--- Message 1 ---
+From: ap@brightwater.example
+To: ar@harborlane.example
+Date: Mon, 14 Dec 2026
+Subject: Remittance advice, payment 330178
+
+We have sent an ACH payment of $4,580.50.
+
+Document     Gross       Discount   Net paid
+2041         1,250.00    0.00       1,250.00
+2047         3,480.50    0.00       3,480.50
+CM-0093      -150.00     0.00       -150.00
+Total                               4,580.50
+
+--- Message 2 ---
+From: accounting@ironbridge.example
+To: ar@harborlane.example
+Date: Tue, 15 Dec 2026
+Subject: Wire PMT 5512
+
+Wire sent today for $9,550.75 covering INV-2055 and INV-2060.
+We held back $195.00 on INV-2060 for one damaged pallet. Photos to follow.

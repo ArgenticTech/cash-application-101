@@ -1,0 +1,10 @@
+customer_id,customer_name,document_number,document_type,document_date,due_date,original_amount,open_balance,currency
+C-1001,Brightwater Foods LLC,INV-2041,Invoice,2026-11-02,2026-12-02,1250.00,1250.00,USD
+C-1001,Brightwater Foods LLC,INV-2047,Invoice,2026-11-09,2026-12-09,3480.50,3480.50,USD
+C-1001,Brightwater Foods LLC,CM-0093,Credit memo,2026-11-16,2026-11-16,-150.00,-150.00,USD
+C-1002,Cedar Hill School District,INV-2052,Invoice,2026-11-11,2026-12-11,918.25,918.25,USD
+C-1003,Ironbridge Builders Inc,INV-2055,Invoice,2026-11-12,2026-12-12,7600.00,7600.00,USD
+C-1003,Ironbridge Builders Inc,INV-2060,Invoice,2026-11-17,2026-12-17,2145.75,2145.75,USD
+C-1004,Larkspur Hotels Group,INV-2063,Invoice,2026-11-18,2026-12-18,1999.00,1999.00,USD
+C-1004,Larkspur Hotels Group,INV-2064,Invoice,2026-11-18,2026-12-18,1999.00,1999.00,USD
+C-1005,Marlow Clinics PLLC,INV-2070,Invoice,2026-11-20,2026-12-20,640.00,640.00,USD

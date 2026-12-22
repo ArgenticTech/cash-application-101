@@ -1,0 +1,15 @@
+{
+  "name": "cash-application-101",
+  "displayName": "Cash Application 101",
+  "version": "1.0.0",
+  "description": "Work out who paid you, read remittances and bank files, match payments to open invoices, and prepare a file for your accounting system.",
+  "author": { "name": "Argentic", "email": "support@argentictech.com", "url": "https://argentictech.com" },
+  "homepage": "https://argentictech.com",
+  "repository": "https://github.com/ArgenticTech/cash-application-101",
+  "license": "MIT",
+  "keywords": ["cash application", "accounts receivable", "remittance", "lockbox", "bank reconciliation", "invoices"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://github.com/ArgenticTech/cash-application-101#readme",
+  "supportUrl": "https://github.com/ArgenticTech/cash-application-101/issues",
+  "privacyPolicyUrl": "https://argentictech.com/privacy-policy"
+}
