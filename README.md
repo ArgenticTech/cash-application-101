@@ -24,7 +24,7 @@ It is a set of instructions only. It has no server, no scripts and no account to
 
 ## Try it
 
-Attach the three fictional files in [`samples`](samples), then try:
+Attach the three fictional files in [`samples`](samples), then try the prompts below. The deposits and open invoices are comma-separated data saved as text files.
 
 1. "Match these deposits to our open invoices and tell me what needs a decision."
 2. "Who sent the $640.00 deposit on December 16?"
