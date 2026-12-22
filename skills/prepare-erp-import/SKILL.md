@@ -47,4 +47,4 @@ Report the count and total for the import file, the exceptions file and the sour
 
 ## Hand it over
 
-Advise loading one or two payments in a test account or small batch first, then comparing the result with the bank total. The user loads the file. Don't post to a live system on your own.
+Advise loading one or two payments in a test account or small batch first, then comparing the result with the bank total. The user loads the file. Don't post it to their system.

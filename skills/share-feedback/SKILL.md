@@ -19,4 +19,4 @@ This plugin doesn't collect or send anything by itself. The user decides what to
    - Email support@argentictech.com
    - Open an issue at https://github.com/ArgenticTech/cash-application-101/issues, which is public
 
-Don't send it for them unless they ask you to and have seen the final text.
+The user sends it. Don't send it for them.

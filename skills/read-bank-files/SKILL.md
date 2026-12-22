@@ -40,7 +40,7 @@ If it doesn't fit, say so and ask which bank it came from and whether the bank s
 **Two separate checks**
 
 - **Payments:** the incoming `16` amounts should equal the `100` total and its item count, if the bank gives them.
-- **File is intact:** the `49` control total is the sum of every amount in that account, including balances and summaries. It isn't a payment total. Its record count covers every line from the `03` through the `49`.
+- **File is intact:** the `49` control total is the sum of the main amount fields in that account, including balances, summaries, credits and debits. Leave out the extra availability amounts that come with funds types `S` and `D`. It isn't a payment total. Its record count covers every line from the `03` through the `49`.
 
 If the second check fails but the first passes, say both, and suggest downloading the file again.
 
